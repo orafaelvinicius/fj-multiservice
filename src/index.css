@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #F4F7FA;
+    color: #1A1C1E;
+  }
+
+  details summary::-webkit-details-marker {
+    display: none;
+  }
+}

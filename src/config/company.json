@@ -1,0 +1,56 @@
+{
+  "brandName": "FJ Multiservice",
+  "legalSubtitle": "Refrigeração & Elétrica",
+  "tagline": "Soluções técnicas residenciais e industriais com agilidade, orçamento transparente e garantia em cada atendimento.",
+  "contact": {
+    "whatsappDigits": "5511999999999",
+    "whatsappDisplay": "(11) 99999-9999",
+    "phoneDisplay": "(11) 3333-4444",
+    "email": "contato@fjmultiservice.com.br",
+    "instagramHandle": "@fjmultiservice",
+    "instagramUrl": "https://instagram.com/fjmultiservice"
+  },
+  "location": {
+    "city": "São Paulo",
+    "state": "SP",
+    "serviceAreaSummary": "São Paulo Capital e Região Metropolitana",
+    "neighborhoods": [
+      "Centro",
+      "Zona Sul",
+      "Zona Oeste",
+      "Zona Leste",
+      "Zona Norte",
+      "ABC Paulista"
+    ],
+    "industrialAreas": [
+      "Distrito Industrial do ABC",
+      "Osasco e Barueri",
+      "Guarulhos e Via Dutra",
+      "Galpões e Condomínios Logísticos",
+      "Comércios, Restaurantes e Clínicas"
+    ],
+    "address": "Atendimento móvel em domicílio e plantas industriais"
+  },
+  "businessHours": {
+    "schedule": [
+      {
+        "label": "Segunda a Sexta",
+        "hours": "08h às 18h"
+      },
+      {
+        "label": "Sábado",
+        "hours": "08h às 14h"
+      }
+    ],
+    "emergencyNote": "Plantão para emergências elétricas e refrigeração crítica"
+  },
+  "whatsappMessages": {
+    "default": "Olá! Gostaria de pedir um orçamento com a FJ Multiservice.",
+    "residential": "Olá! Preciso de atendimento residencial em refrigeração ou elétrica.",
+    "industrial": "Olá! Preciso de atendimento técnico industrial/comercial em refrigeração ou elétrica."
+  },
+  "site": {
+    "baseUrl": "https://fjmultiservice.com.br",
+    "lastUpdated": "2026-12-17"
+  }
+}
