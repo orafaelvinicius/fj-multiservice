@@ -11,21 +11,21 @@
     "instagramUrl": "https://instagram.com/fjmultiservice"
   },
   "location": {
-    "city": "São Paulo",
-    "state": "SP",
-    "serviceAreaSummary": "São Paulo Capital e Região Metropolitana",
+    "city": "Natal",
+    "state": "RN",
+    "serviceAreaSummary": "Natal e Região Metropolitana",
     "neighborhoods": [
       "Centro",
       "Zona Sul",
       "Zona Oeste",
       "Zona Leste",
       "Zona Norte",
-      "ABC Paulista"
+      "São Gonçalo do Amarante",
+      "Extremoz",
+      "Parnamirim",
+      "Macaíba"
     ],
     "industrialAreas": [
-      "Distrito Industrial do ABC",
-      "Osasco e Barueri",
-      "Guarulhos e Via Dutra",
       "Galpões e Condomínios Logísticos",
       "Comércios, Restaurantes e Clínicas"
     ],
