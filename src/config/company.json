@@ -3,10 +3,10 @@
   "legalSubtitle": "Refrigeração & Elétrica",
   "tagline": "Soluções técnicas residenciais e industriais com agilidade, orçamento transparente e garantia em cada atendimento.",
   "contact": {
-    "whatsappDigits": "5511999999999",
-    "whatsappDisplay": "(11) 99999-9999",
-    "phoneDisplay": "(11) 3333-4444",
-    "email": "contato@fjmultiservice.com.br",
+    "whatsappDigits": "5584987072877",
+    "whatsappDisplay": "+55 84 98707-2877",
+    "phoneDisplay": "+55 84 98707-2877",
+    "email": "fjmultiservice@gmail.com.br",
     "instagramHandle": "@fjmultiservice",
     "instagramUrl": "https://instagram.com/fjmultiservice"
   },
@@ -34,12 +34,8 @@
   "businessHours": {
     "schedule": [
       {
-        "label": "Segunda a Sexta",
-        "hours": "08h às 18h"
-      },
-      {
-        "label": "Sábado",
-        "hours": "08h às 14h"
+        "label": "Segunda a Domingo",
+        "hours": "24 horas"
       }
     ],
     "emergencyNote": "Plantão para emergências elétricas e refrigeração crítica"
@@ -50,7 +46,7 @@
     "industrial": "Olá! Preciso de atendimento técnico industrial/comercial em refrigeração ou elétrica."
   },
   "site": {
-    "baseUrl": "https://fjmultiservice.com.br",
+    "baseUrl": "https://fj-multiservice.vercel.app/",
     "lastUpdated": "2026-12-17"
   }
 }
